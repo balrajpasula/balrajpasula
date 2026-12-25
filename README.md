@@ -120,7 +120,7 @@ Full write-ups are on my [LinkedIn](https://www.linkedin.com/in/balraj-pasula/re
 <!--ACTIVITY:START-->
 | time (IST) | event |
 |---|---|
-| Nov 24 · 17:05 | 🚀 pushed 1 commit to **openvpn-split-tunnel-guide** |
+| — | quiet week, probably debugging prod |
 <!--ACTIVITY:END-->
 
 ### 🐍 Contribution graph
